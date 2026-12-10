@@ -37,16 +37,4 @@ It gives real-time feedback to users about the strength of their password.
 
 ---
 
-## 📌 Future Improvements
 
-* Add password visibility toggle 👁️
-* Add progress bar indicator
-* Improve strength algorithm
-
----
-
-## 🙌 Author
-
-Abdul Hannan Zahid
-
----
