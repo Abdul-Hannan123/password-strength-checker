@@ -17,11 +17,3 @@ It gives real-time feedback to users about the strength of their password.
 * Clean and responsive UI
 
 ---
-
-## 🛠️ Technologies Used
-
-* HTML
-* CSS
-* JavaScript
-
----
