@@ -25,16 +25,3 @@ It gives real-time feedback to users about the strength of their password.
 * JavaScript
 
 ---
-
-## 💡 How It Works
-
-* When the user types a password:
-
-  * If it's short or simple → **Weak**
-  * If it has some complexity → **Medium**
-  * If it includes uppercase, lowercase, numbers, and symbols → **Strong**
-* JavaScript handles validation and updates UI dynamically
-
----
-
-
