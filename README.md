@@ -1,6 +1,6 @@
 # 🔐 Password Strength Checker
 
 A simple and responsive Password Strength Checker built using **HTML, CSS, and JavaScript**.
-The NSCT aims to test industry readiness through every question. Wherever possible, a question places a computing fundamental in a situation a graduate could meet at work, such as finding a defect, estimating a system's load or choosing between designs
+The NSCT aims to test industry readiness through every question. Wherever possible, a question places a computing fundamental in a situation a graduate could meet at work, such as finding a defect
 
 ---
