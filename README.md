@@ -1,7 +1,6 @@
 # 🔐 Password Strength Checker
 
 A simple and responsive Password Strength Checker built using **HTML, CSS, and JavaScript**.
-REG
 
 
 ---
