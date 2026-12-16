@@ -1,7 +1,7 @@
 # 🔐 Password Strength Checker
 
 A simple and responsive Password Strength Checker built using **HTML, CSS, and JavaScript**.
-REG 3320212154519 AXN8801 P
+REG 3320212154519
 
 
 ---
