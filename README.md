@@ -1,5 +1,5 @@
 # 🔐 Password Strength Checker
 
-A simple and responsive 
+A simple and 
 
 ---
