@@ -1,5 +1,5 @@
 # 🔐 Password Strength Checker
 
-A simple
+A
 
 ---
