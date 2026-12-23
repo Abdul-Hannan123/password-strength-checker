@@ -1,5 +1,9 @@
 # 🔐 Password Strength Checker
 
-A
+Asnapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again 
+snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again 
+snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again 
+snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again 
+snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again snapchat pr add krn apko again 
 
 ---
